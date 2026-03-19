@@ -514,10 +514,14 @@
 <section class="waitlist" id="waitlist">
     <h2>Be first in line.</h2>
     <p>Aria is in private alpha on macOS. Join the waitlist and we'll let you know when it's your turn.</p>
-    <div class="email-form">
-        <input type="email" placeholder="you@email.com" aria-label="Email address">
-        <button class="btn btn-primary" onclick="this.textContent='Added!'; this.style.opacity='0.7'">Join Waitlist</button>
-    </div>
+    <form class="email-form" action="https://formsubmit.co/frank@cognalith.ca" method="POST">
+        <input type="hidden" name="_subject" value="Aria Systems — New Waitlist Signup">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://ariasystems.ai#thanks">
+        <input type="hidden" name="_template" value="table">
+        <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button type="submit" class="btn btn-primary">Join Waitlist</button>
+    </form>
 </section>
 
 <footer>
